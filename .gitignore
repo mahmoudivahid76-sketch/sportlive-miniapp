@@ -7,3 +7,6 @@
 __pycache__/
 *.py[cod]
 *.before_render
+
+node_modules/
+.wrangler/
