@@ -1,0 +1,17 @@
+PASS - Python syntax / AST
+PASS - HTML parser
+PASS - Mini App team list matches bot TEAMS
+PASS - same-origin live API route
+PASS - health route
+PASS - WebApp team data contract
+PASS - team allowlist validation
+PASS - HLS quality selector
+PASS - HTTPS stream validation
+PASS - Football360 fallback
+PASS - RTL Persian document
+PASS - responsive mobile layout
+PASS - reduced motion preference
+PASS - bot menu live entry
+PASS - no forced channel join in release
+
+All offline release checks passed.
